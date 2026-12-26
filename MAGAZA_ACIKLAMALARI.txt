@@ -1,0 +1,53 @@
+========================================================================
+GOOGLE PLAY MAĞAZA METİNLERİ VE FORM CEVAPLARI
+========================================================================
+
+[TÜRKÇE — TR]
+Uygulama Adı (max 30 karakter):
+1900 Demir Yumruklar
+
+Kısa Açıklama (71/80 karakter):
+1900'ler 16-bit piksel arcade boks! Gard kır, kontra vur, kemeri kazan!
+
+Uzun Açıklama:
+1900'lerin gaz lambalı dövüş salonlarına adım at! "1900'ler Ringi: Demir Yumruklar", klasik 16-bit piksel sanatını modern refleks tabanlı boks mekanikleriyle buluşturan çevrimdışı bir arcade boks oyunudur.
+
+ÖZELLİKLER:
+• 4 Benzersiz 1900'ler Rakibi: Liman Devi'nden final bossu Demir Sakal'a kadar her biri kendi saldırı düzenine ve geçmiş hikayesine sahip rakiplerle yüzleş.
+• Gard Kırma Sistemi: Rakiplerin gardını 4 aşamalı pirinç barla parçala ve sersemledikleri anda yıkıcı ceza yumrukları indir.
+• Kontra Yumruk & Refleks: Rakiplerin ağır darbelerinden kaçın, doğru zamanlamayla kontra vur ve kıvılcımlı etkiyle ringi sars.
+• Nakavt Direniş (QTE) Sistemi: Yere serildiğinde 1900'ler pirinç zamanlama kadranında tam isabet yakala ve ayağa kalk!
+• Hikaye Modu & Piksel Final: Maç öncesi dosya defterinden rakiplerini tanı, şampiyonluk kemerini kaldır ve piksel görsel roman finalini aç.
+• %100 Çevrimdışı & Reklamsız: İnternet bağlantısı gerekmez, hesap açma yok, veri toplama yok.
+
+------------------------------------------------------------------------
+
+[ENGLISH — EN]
+App Name (max 30 chars):
+1900 Iron Fists Boxing
+
+Short Description (76/80 chars):
+16-bit 1900s retro arcade boxing! Break guards, land counters, win the belt.
+
+Full Description:
+Step into the gaslit boxing halls of the 1900s! 1900 Demir Yumruklar is an offline 16-bit pixel-art arcade boxing game built around sharp timing, guard-breaking combos, and crisp counterpunches.
+
+FEATURES:
+• 4 Distinct 1900s Rivals: Battle your way from dockside bruisers to the final champion, Iron Beard, each with unique attack patterns and story files.
+• Guard Break System: Shatter your opponent's guard across a 4-stage Victorian brass gauge for punishing follow-up blows.
+• Crisp Counterpunches: Slip heavy swings and fire back with explosive counter hits.
+• Knockdown QTE Recovery: Hit the sweet spot on the brass timing gauge to beat the referee's count.
+• Story Mode & Pixel Ending: Explore rival dossiers and unlock the 4-scene retro pixel visual novel championship ending.
+• 100% Offline & Privacy-First: No internet required, no ads, no accounts, and zero data collection.
+
+------------------------------------------------------------------------
+
+GOOGLE PLAY CONSOLE FORM CEVAPLARI (HIZLI REHBER)
+- Kategori: Oyunlar -> Spor (veya Aksiyon / Arcade)
+- Veri Güvenliği (Data Safety):
+  * "Uygulamanız gerekli kullanıcı veri türlerinden herhangi birini topluyor veya paylaşıyor mu?" -> HAYIR
+- Reklamlar (Ads):
+  * "Uygulamam reklam içeriyor mu?" -> HAYIR, reklam içermiyor
+- İçerik Derecelendirmesi (IARC):
+  * Şiddet: Stilize / çizgi-piksel spor boksu (gerçekçi kan veya vahşet yok -> genellikle PEGI 7 / ESRB Everyone 10+ çıkar).
+  * Kullanıcı etkileşimi / konum paylaşımı / oyun içi satın alma: HAYIR.
